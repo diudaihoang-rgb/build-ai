@@ -15,7 +15,7 @@ export default function App() {
             </div>
           </div>
           <span className="rounded-full border border-white/10 px-2.5 py-1 text-[11px] text-white/45">
-            mock build · offline
+            reference studio
           </span>
         </div>
       </header>
@@ -25,8 +25,8 @@ export default function App() {
       </main>
 
       <footer className="mx-auto max-w-5xl px-4 py-8 text-center text-xs text-white/30">
-        Studio UI reproduction with sample data. Generation is mocked locally — no API keys, no
-        network calls.
+        Studio UI reproduction with sample data. Defaults to offline mock generation; add a
+        Gemini or OpenAI key in Settings to generate for real. History is saved in your browser.
       </footer>
     </div>
   );
