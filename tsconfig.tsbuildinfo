@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/components/CollageModal.tsx","./src/components/GenerationPanel.tsx","./src/components/ReferenceCard.tsx","./src/components/StudioPage.tsx","./src/components/icons.tsx","./src/data/references.ts","./src/lib/placeholder.ts"],"version":"5.7.3"}
